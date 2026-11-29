@@ -42,7 +42,7 @@ def stampa_numeri():
 
 
 stampa_numeri()
-print("Esercizio 4 ")
+print("Esercizio 4")
 
 
 # Esercizio 5
@@ -56,7 +56,7 @@ def iniziali(nome):
 
 
 assert iniziali("Tizio Caio") == "T.C.", "Valore restituito non corretto."
-print("Esercizio 5 ")
+print("Esercizio 5")
 
 
 # Esercizio 6
@@ -85,7 +85,7 @@ def collatz(n):
 
 
 assert collatz(10) == [10, 5, 16, 8, 4, 2, 1], "Valore restituito non corretto."
-print("Esercizio 7 ")
+print("Esercizio 7")
 
 
 # Esercizio 8
